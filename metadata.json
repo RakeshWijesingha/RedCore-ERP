@@ -1,0 +1,5 @@
+{
+  "name": "RedCore ERP Bot",
+  "description": "An intelligent ERP onboarding assistant that learns user personas and integrates social media channels via Gemini AI.",
+  "requestFramePermissions": []
+}
